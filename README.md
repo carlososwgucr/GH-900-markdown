@@ -37,3 +37,9 @@ git commit - "First commit"
 | Language  | Python                 |
 | Version   | 1.0                    |
 | Author    | Development Team       |
+
+### Tasks
+- [x] Create repository
+- [x] Add README
+- [x] Document installation
+- [ ] Publish release
